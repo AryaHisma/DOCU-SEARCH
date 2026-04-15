@@ -1,0 +1,6 @@
+node_modules/
+client/node_modules/
+server/uploads/
+server/index.json
+dist/
+.env
